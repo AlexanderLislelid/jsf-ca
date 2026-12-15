@@ -11,12 +11,13 @@ export default function AboutPage() {
         Next-Aisle is an online store built for people who want a simple,
         no-fuss shopping experience. We bring together a wide range of products
         in one place, making it easy to browse, compare, and find exactly what
-        you're looking for.
+        you&apos;re looking for.
       </p>
       <p>
         Our goal is to make online shopping fast and reliable, from searching
         for products to checking out. We are always working to improve our
-        selection and service, and we'd love to hear from you if you have any
+        selection and service, and we&apos;d love to hear from you if you have
+        any
         <Link href="/contact" className="text-green-700 underline">
           {" "}
           questions or feedback
