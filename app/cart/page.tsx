@@ -10,7 +10,7 @@ export default function CartPage() {
   const clearAll = useCartStore((state) => state.clearCart);
 
   const total = items.reduce(
-    (sum, item) => sum + item.price * item.quantity,
+    (sum, item) => sum + (item.discountedPrice ?? item.price) * item.quantity,
     0,
   );
 
@@ -84,7 +84,12 @@ export default function CartPage() {
                         <Plus size={"14px"} className="text-white" />
                       </button>
                     </div>
-                    <div>{(item.price * item.quantity).toFixed(2)} kr</div>
+                    <div>
+                      {(
+                        (item.discountedPrice ?? item.price) * item.quantity
+                      ).toFixed(2)}{" "}
+                      kr
+                    </div>
                   </div>
                 </div>
               </li>
